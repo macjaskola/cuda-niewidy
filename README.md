@@ -1,2 +1,1 @@
-# cuda-niewidy
-Skrypty, skrypciki...
+# I LOVE POWERSHELL you know?
