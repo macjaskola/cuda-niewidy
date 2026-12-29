@@ -1,0 +1,1 @@
+Move-ADDirectoryServerOperationMasterRole  -Indentity "nazwa_serwera" -OperationMasterRole 0,1,2,3,4
